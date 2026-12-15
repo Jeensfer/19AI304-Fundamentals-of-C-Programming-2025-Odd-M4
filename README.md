@@ -116,6 +116,7 @@ int main()
 ```
 
 ### Output:
+<img width="380" height="134" alt="image" src="https://github.com/user-attachments/assets/b924606b-b55c-442c-839a-9c57c799c0aa" />
 
 
 ### Result:
@@ -207,6 +208,7 @@ int main()
 ```
 
 ### Output:
+<img width="340" height="159" alt="image" src="https://github.com/user-attachments/assets/9972f84f-a4d4-4fdb-8fee-1e1a92bfa3d6" />
 
 
 ### Result:
@@ -307,6 +309,7 @@ float ftocel(void)
 ```
 
 ### Output:
+<img width="424" height="168" alt="image" src="https://github.com/user-attachments/assets/e5d1db40-21e2-4056-8705-bef58b18c63e" />
 
 
 ### Result:
@@ -429,6 +432,7 @@ int main()
 ```
 
 ### Output:
+<img width="452" height="132" alt="image" src="https://github.com/user-attachments/assets/931f6699-0dce-4523-8097-21aa018ea11e" />
 
 
 ### Result:
@@ -517,6 +521,7 @@ int main()
 ```
 
 ### Output:
+<img width="351" height="133" alt="image" src="https://github.com/user-attachments/assets/b74b96f7-754b-40d9-adce-29bd537339b6" />
 
 
 ### Result:
